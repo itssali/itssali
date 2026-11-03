@@ -82,6 +82,23 @@ weather and system info on demand.
 <img alt="" height="1" width="533" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/spacer.png"/>
 
 <br/>
+<a href="https://github.com/dundee/gdu"><img alt="The gdu icon" src="https://github.com/dundee.png?size=128" width="64"/></a>
+<h3 align="center">gdu</h3>
+<p align="center"><em>Fast disk usage analyzer with console interface written in Go</em></p>
+<p align="center">
+fix(device): resolve symlinks in the scanned root for --no-cross
+</p>
+<p align="center"><code>Go</code></p>
+<p align="center">
+<a href="https://github.com/dundee/gdu/pull/705"><img alt="Pull request 705, merged" src="https://img.shields.io/badge/PR%20%23705-merged-D98A66?style=flat-square&logo=github&logoColor=white&labelColor=35322D"/></a>
+<a href="https://github.com/dundee/gdu"><img alt="Stars on gdu" src="https://img.shields.io/github/stars/dundee/gdu?style=flat-square&label=stars&color=D98A66&labelColor=35322D"/></a>
+</p>
+<br/>
+</td>
+<td width="33%" align="center" valign="top">
+<img alt="" height="1" width="533" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/spacer.png"/>
+
+<br/>
 <a href="https://github.com/home-assistant/core"><img alt="The core icon" src="https://github.com/home-assistant.png?size=128" width="64"/></a>
 <h3 align="center">core</h3>
 <p align="center"><em>:house_with_garden: Open source home automation that puts local control and privacy first.</em></p>
@@ -115,6 +132,11 @@ Tunnelblick 10.0 refused to import VPN configurations that keep their certificat
 </p>
 <br/>
 </td>
+</tr>
+</table>
+
+<table align="center">
+<tr>
 <td width="33%" align="center" valign="top">
 <img alt="" height="1" width="533" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/spacer.png"/>
 
@@ -132,11 +154,6 @@ Add `--excluded-declaration-types` option to `docComments` rule
 </p>
 <br/>
 </td>
-</tr>
-</table>
-
-<table align="center">
-<tr>
 <td width="33%" align="center" valign="top">
 <img alt="" height="1" width="533" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/spacer.png"/>
 
@@ -172,8 +189,13 @@ Remote Access never offered the Mac's Tailscale address when Tailscale came from
 </p>
 <br/>
 </td>
+</tr>
+</table>
+
+<table align="center">
+<tr>
 <td width="33%" align="center" valign="top">
-<img alt="" height="1" width="533" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/spacer.png"/>
+<img alt="" height="1" width="1600" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/spacer.png"/>
 
 <br/>
 <a href="https://github.com/martinfekete10/Tuneful"><img alt="The Tuneful icon" src="https://raw.githubusercontent.com/itssali/itssali/main/assets/oss-tuneful.png" width="64"/></a>
